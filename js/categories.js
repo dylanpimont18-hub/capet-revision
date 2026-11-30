@@ -1,5 +1,5 @@
 // app/js/categories.js
-// Deux niveaux de regroupement des trente-trois thèmes du corpus :
+// Deux niveaux de regroupement des trente-deux thèmes du corpus :
 //   génie      la discipline (électrique, énergétique et fluidique, mécanique,
 //              informatique et automatique) ;
 //   catégorie  une famille de thèmes à l'intérieur d'un génie.
@@ -15,7 +15,7 @@ export const GENIES = [
   { code: "mecanique", titre: "Génie mécanique",
     resume: "Cinématique, dynamique, transmission de puissance" },
   { code: "informatique", titre: "Génie informatique et automatique",
-    resume: "Asservissements, systèmes embarqués, programmation, réseaux, logique, ingénierie système" },
+    resume: "Asservissements, systèmes embarqués, programmation, réseaux, logique" },
 ];
 
 export const CATEGORIES = [
@@ -59,9 +59,6 @@ export const CATEGORIES = [
   { code: "numerique", genie: "informatique", titre: "Numérique et communication",
     resume: "Microcontrôleurs, programmation, réseaux industriels, transmissions, logique, GRAFCET",
     themes: ["T24", "T25", "T28", "T29", "T33"] },
-  { code: "systeme", genie: "informatique", titre: "Ingénierie système",
-    resume: "Analyse fonctionnelle, SysML, chaînes d'information et d'énergie, exigences",
-    themes: ["T32"] },
 ];
 
 // Types de cartes proposés au filtre. « tous » n'exclut rien.

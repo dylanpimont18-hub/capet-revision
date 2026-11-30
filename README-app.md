@@ -6,8 +6,9 @@ ne jamais l'éditer à la main dans `app/` (`cards.json`, `svg/`,
 `sw-assets.js` sont écrasés à chaque régénération et ne sont pas
 versionnés, voir plus bas).
 
-État courant (2026-11-10) : 727 cartes — 421 formules, 272 pièges,
-34 schémas — réparties sur 33 thèmes, poids de 0,231 à 1,3. 34 SVG
+État courant (2026-11-30) : 710 cartes — 415 formules, 262 pièges,
+33 schémas — réparties sur 32 thèmes (T32 SysML retiré, hors programme
+2027), poids de 0,231 à 1,3. 33 SVG
 compilés depuis les fiches LaTeX (0 échec). KaTeX 0.16.9 vendored dans `app/vendor/katex/` (62 fichiers,
 dont les 20 polices `.woff2` précachées par le service worker). 66
 entrées dans le cache du service worker.
@@ -136,7 +137,7 @@ sujet non vérifiable ici.
 
 ## Catégories
 
-`js/categories.js` regroupe les trente-trois thèmes en treize catégories réparties
+`js/categories.js` regroupe les trente-deux thèmes en douze catégories réparties
 dans quatre génies (électrique, énergétique et fluidique, mécanique,
 informatique et automatique) et définit les types filtrables. L'écran
 `#/categories` lance `#/reviser?genie=<code>`, `?cat=<code>`, `?theme=<Txx>`,
